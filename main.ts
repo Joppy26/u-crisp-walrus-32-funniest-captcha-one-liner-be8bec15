@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const ENTRY =
-  "Please select every square containing a traffic light. We already know which one you are, human — we just enjoy watching you prove it.";
+  "Select every square with a traffic light. We already know which one you are, human — we just enjoy watching you prove it.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
